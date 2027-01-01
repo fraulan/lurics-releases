@@ -10,7 +10,7 @@
 
 [![Lurics 1.0.1](https://img.shields.io/github/v/release/fraulan/lurics-releases?color=1756af)](https://github.com/fraulan/lurics-releases/releases/tag/v1.0.1)
 [![Windows 11 x64](https://img.shields.io/badge/Windows-11%20x64-1756af)](https://lurics.app/help/)
-[![Installer downloads for the latest release](https://img.shields.io/github/downloads/fraulan/lurics-releases/latest/Lurics-Setup.exe?label=setup%20downloads&color=16765b)](https://github.com/fraulan/lurics-releases/releases/latest)
+[![All-time Windows installer downloads](https://raw.githubusercontent.com/fraulan/lurics-releases/download-stats/downloads.svg)](https://github.com/fraulan/lurics-releases/releases)
 
 [Try the demo](https://lurics.app/#modes) &nbsp; · &nbsp; [Check your player](https://lurics.app/help/compatibility/) &nbsp; · &nbsp; [Help](https://lurics.app/help/)
 
